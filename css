@@ -1,0 +1,218 @@
+/*!
+ * Start Bootstrap - Scrolling Nav (https://startbootstrap.com/template-overviews/scrolling-nav)
+ * Copyright 2013-2017 Start Bootstrap
+ * Licensed under MIT (https://github.com/BlackrockDigital/startbootstrap-scrolling-nav/blob/master/LICENSE)
+ */
+
+
+header {
+  padding: 300px 0 150px;
+  background-color: #450084;
+  color: white;
+  position: relative;
+  height: 400px;
+  font-family: museo-slab, serif;
+  font-size: 3em;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+  background-image: url("JMU DHALL HEADER.png");
+}
+
+header h1 {
+font-size: 1.8em;
+}
+
+
+nav {
+  background-color: #AD9C65;
+}
+
+.navbar {
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.nav-logo {
+  height: 110px;   
+  width: auto;
+}
+
+.navbar-brand {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+
+.header-content {
+  position: absolute;
+  bottom: 20px;
+  left: 10px;
+}
+
+h2{
+  font-size: 2em; }
+
+
+#section1 {
+  background-image: url("app-store-image.png");
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: auto 220px;
+   font-size: 1.3em;
+   font-family: museo-slab, serif;
+
+  padding: 10px 15px 145px;
+}
+
+section h1 {
+  font-weight: bold;
+}
+
+#section2 {
+padding-left: 60px;
+padding-right:60px;
+padding:20px;
+font-size: 1.2em;
+ font-family: museo-slab, serif;
+}
+
+section h2 {
+  font-weight: bold;
+}
+
+
+.section2-img {
+  width: 500px;
+  height: auto;
+  display: block;
+
+}
+
+.section2-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+
+section h3 {
+  font-weight: bold;
+}
+
+
+#section3 {
+  padding: 30px 10px;
+  font-size: 1.5em;
+  margin: 0 auto;
+  max-width: 1190px;
+   font-family: museo-slab, serif;
+}
+
+.section3-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+
+.features-list {
+  flex: 1;
+}
+
+.section3-img {
+  width: 500px;   
+  height: auto;
+  margin-left: 30px;
+}
+
+
+section h4 {
+  font-weight: bold;
+}
+
+
+#section4 {
+padding-left: 70px;
+padding-right:60px;
+padding:15px;
+font-size: 1.1em;
+ font-family: museo-slab, serif;
+}
+
+#section4
+.dining-list {
+  font-size: 1em;
+  line-height: 1.6;
+  margin: 0;   
+  column-count: 4;
+  column-gap: 40px;
+  margin: 0;
+ padding:0;
+  gap: 15px 30px;
+  width: 100%;
+  padding-left:15px;
+  margin: 0;
+   font-family: museo-slab, serif;
+}
+
+
+.dining-list a {
+  color: #450084;   
+  text-decoration: none;
+}
+
+.dining-list a:visited {
+  color: #AD9C65;  
+}
+
+
+
+#section5 {
+padding-left: 60px;
+padding-right:60px;
+padding:8px;
+font-size: 1.3em;
+font-family: museo-slab, serif;
+text-align: center;
+
+}
+
+section h2{
+  font-weight: bold;
+  align-items: center;
+}
+
+section {
+  padding: 40px 30px;
+}
+
+footer {
+  padding: 10px;
+  background-color: #F4EFE1;
+  color: #450084;
+  font-size: 2em;
+  font-family: museo-slab, serif;
+  align-items: center;
+  font-weight: bold;
+}
+
+.image-row {
+  display: flex;
+  gap: 10px;           /* space between images */
+  justify-content: center;
+  align-items: center;
+}
+
+.image-row img {
+  width: 130px;  
+  height: auto;
+}
+
+.gold-bg {
+  background-color: #F4EFE1;
+}
+
+
+
+
+
